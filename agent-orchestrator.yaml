@@ -1,0 +1,19 @@
+port: 3000
+defaults:
+  runtime: tmux
+  agent: claude-code
+  workspace: worktree
+  notifiers:
+    - desktop
+projects:
+  thebadbox:
+    name: thebadbox
+    repo: the-cano/thebadbox
+    path: /Users/alejandro.cano/orchestra/thebadbox
+    defaultBranch: main
+    sessionPrefix: the
+    scm:
+      plugin: github
+    tracker:
+      plugin: linear
+      teamId: "TBB"
